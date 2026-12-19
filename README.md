@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Q-Fleet AI
 
 **Quantum-Inspired Multi-Objective Optimization for ML-Based Fuel-Efficient Delivery Fleet Routing**
@@ -98,4 +98,4 @@ Open **`http://localhost:5173`** in your browser.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for full pipeline and endpoint details.
 =======
 # EcoRite
->>>>>>> 0611c870e58431c2263ca387c217df2a909d13bf
+
